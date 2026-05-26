@@ -1,0 +1,136 @@
+﻿<Window x:Class="Podgotovka.Windows.OrderAddEdit"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Добавление/редактирование заказа" 
+        Height="700" Width="800"
+        WindowStartupLocation="CenterScreen"
+        ResizeMode="NoResize"
+        Closing="Window_Closing">
+
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <StackPanel Grid.Row="0" Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,0,0,10">
+            <TextBlock Text="Текущий пользователь: " VerticalAlignment="Center"/>
+            <TextBlock x:Name="txtUserFIO" VerticalAlignment="Center" Margin="5,0" FontWeight="Bold"/>
+        </StackPanel>
+
+        <TextBlock Grid.Row="1" Name="txtName" 
+                   Text="Создание/редактирование заказа" 
+                   FontSize="18" 
+                   FontWeight="Bold" 
+                   HorizontalAlignment="Center"
+                   Margin="0,0,0,20"/>
+
+        <ScrollViewer Grid.Row="2" VerticalScrollBarVisibility="Auto">
+            <StackPanel>
+                <TextBlock Name="lblOrderNumber" Text="Номер заказа" Margin="0,5,0,0" FontWeight="Bold"/>
+                <TextBox Name="txtНомерЗаказа" Margin="0,0,0,10" IsReadOnly="True" Background="LightGray"/>
+
+                <TextBlock Text="Статус заказа" Margin="0,5,0,0" FontWeight="Bold"/>
+                <ComboBox Name="cmbСтатус" Margin="0,0,0,10">
+                    <ComboBoxItem Content="Новый"/>
+                    <ComboBoxItem Content="В обработке"/>
+                    <ComboBoxItem Content="Собирается"/>
+                    <ComboBoxItem Content="Доставляется"/>
+                    <ComboBoxItem Content="Завершен"/>
+                    <ComboBoxItem Content="Отменен"/>
+                </ComboBox>
+
+                <TextBlock Text="Адрес пункта выдачи" Margin="0,5,0,0" FontWeight="Bold"/>
+                <ComboBox Name="cmbАдресПунктаВыдачи" Margin="0,0,0,10" DisplayMemberPath="Адрес" SelectedValuePath="Код"/>
+
+                <TextBlock Text="Дата заказа" Margin="0,5,0,0" FontWeight="Bold"/>
+                <DatePicker Name="dpДатаЗаказа" Margin="0,0,0,10"/>
+
+                <TextBlock Text="Дата доставки" Margin="0,5,0,0" FontWeight="Bold"/>
+                <DatePicker Name="dpДатаДоставки" Margin="0,0,0,10"/>
+
+                <TextBlock Text="Код клиента" Margin="0,5,0,0" FontWeight="Bold"/>
+                <ComboBox Name="cmbКлиент" Margin="0,0,0,10" DisplayMemberPath="ФИО" SelectedValuePath="Код"/>
+
+                <TextBlock Text="Код для получения" Margin="0,5,0,0" FontWeight="Bold"/>
+                <TextBox Name="txtКодДляПолучения" Margin="0,0,0,10" MaxLength="6"/>
+
+                <Border BorderBrush="Gray" BorderThickness="1" Margin="0,10,0,10" Padding="10">
+                    <StackPanel>
+                        <TextBlock Text="Товары в заказе" FontWeight="Bold" Margin="0,0,0,10"/>
+
+                        <ListView x:Name="lvProducts" Height="200" Margin="0,0,0,10">
+                            <ListView.View>
+                                <GridView>
+                                    <GridViewColumn Header="Артикул" Width="80" DisplayMemberBinding="{Binding Товар.Артикул}"/>
+                                    <GridViewColumn Header="Наименование" Width="200" DisplayMemberBinding="{Binding Товар.НаименованиеТовара}"/>
+                                    <GridViewColumn Header="Категория" Width="100" DisplayMemberBinding="{Binding Товар.КатегорияТовара}"/>
+                                    <GridViewColumn Header="Количество" Width="80">
+                                        <GridViewColumn.CellTemplate>
+                                            <DataTemplate>
+                                                <TextBox Text="{Binding Количество, UpdateSourceTrigger=PropertyChanged}" 
+                                                         Width="60" TextAlignment="Center"/>
+                                            </DataTemplate>
+                                        </GridViewColumn.CellTemplate>
+                                    </GridViewColumn>
+                                    <GridViewColumn Header="Цена" Width="80" DisplayMemberBinding="{Binding Товар.Цена, StringFormat={}{0:F2}}"/>
+                                    <GridViewColumn Header="Сумма" Width="80" DisplayMemberBinding="{Binding Сумма, StringFormat={}{0:F2}}"/>
+                                    <GridViewColumn Header="" Width="50">
+                                        <GridViewColumn.CellTemplate>
+                                            <DataTemplate>
+                                                <Button Content="✖" Click="btnRemoveProduct_Click" 
+                                                        Tag="{Binding}" Background="LightCoral" Width="30" Height="25"/>
+                                            </DataTemplate>
+                                        </GridViewColumn.CellTemplate>
+                                    </GridViewColumn>
+                                </GridView>
+                            </ListView.View>
+                        </ListView>
+
+                        <Border BorderBrush="LightGray" BorderThickness="1" Padding="10" Margin="0,5,0,0">
+                            <StackPanel>
+                                <TextBlock Text="Добавить товар" FontWeight="Bold" Margin="0,0,0,10"/>
+                                <Grid>
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="*"/>
+                                        <ColumnDefinition Width="Auto"/>
+                                        <ColumnDefinition Width="Auto"/>
+                                    </Grid.ColumnDefinitions>
+
+                                    <ComboBox x:Name="cmbТовар" Grid.Column="0" Margin="0,0,5,0">
+                                        <ComboBox.ItemTemplate>
+                                            <DataTemplate>
+                                                <StackPanel Orientation="Horizontal">
+                                                    <TextBlock Text="{Binding Артикул}" Width="60" FontWeight="Bold"/>
+                                                    <TextBlock Text=" - " />
+                                                    <TextBlock Text="{Binding НаименованиеТовара}" Width="150"/>
+                                                    <TextBlock Text=" (" />
+                                                    <TextBlock Text="{Binding КатегорияТовара}" Foreground="Gray"/>
+                                                    <TextBlock Text=")" />
+                                                </StackPanel>
+                                            </DataTemplate>
+                                        </ComboBox.ItemTemplate>
+                                    </ComboBox>
+
+                                    <TextBox x:Name="txtКоличествоТовара" Grid.Column="1" Width="60" Margin="5,0" Text="1" TextAlignment="Center"/>
+                                    <Button Grid.Column="2" Content="Добавить" Click="btnAddProduct_Click" Padding="10,5" Margin="5,0,0,0"/>
+                                </Grid>
+                            </StackPanel>
+                        </Border>
+                    </StackPanel>
+                </Border>
+            </StackPanel>
+        </ScrollViewer>
+
+        <StackPanel Grid.Row="3" 
+                    Orientation="Horizontal" 
+                    HorizontalAlignment="Center" 
+                    Margin="0,20,0,0">
+            <Button Name="btnSave" Click="btnSave_Click" Content="Сохранить" Width="100" Height="35" Margin="10" Background="LightGreen"/>
+            <Button Name="btnDelete" Click="btnDelete_Click" Content="Удалить" Width="100" Height="35" Margin="10" Background="LightCoral" Visibility="Collapsed"/>
+            <Button Name="btnCancel" Click="btnCancel_Click" Content="Отмена" Width="100" Height="35" Margin="10" Background="LightGray"/>
+        </StackPanel>
+    </Grid>
+</Window>

@@ -1,0 +1,67 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Mapping Space="C-S" xmlns="http://schemas.microsoft.com/ado/2009/11/mapping/cs">
+  <EntityContainerMapping StorageEntityContainer="Хранилище ОбувьModelContainer" CdmEntityContainer="ОбувьEntities">
+    <EntitySetMapping Name="Заказ">
+      <EntityTypeMapping TypeName="ОбувьModel.Заказ">
+        <MappingFragment StoreEntitySet="Заказ">
+          <ScalarProperty Name="НомерЗаказа" ColumnName="НомерЗаказа" />
+          <ScalarProperty Name="АртикулЗаказа" ColumnName="АртикулЗаказа" />
+          <ScalarProperty Name="ДатаЗаказа" ColumnName="ДатаЗаказа" />
+          <ScalarProperty Name="ДатаДоставки" ColumnName="ДатаДоставки" />
+          <ScalarProperty Name="АдресПунктаВыдачи" ColumnName="АдресПунктаВыдачи" />
+          <ScalarProperty Name="КодКлиента" ColumnName="КодКлиента" />
+          <ScalarProperty Name="КодДляПолучения" ColumnName="КодДляПолучения" />
+          <ScalarProperty Name="СтатусЗаказа" ColumnName="СтатусЗаказа" />
+          <ScalarProperty Name="Код" ColumnName="Код" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="ЗаказТовар">
+      <EntityTypeMapping TypeName="ОбувьModel.ЗаказТовар">
+        <MappingFragment StoreEntitySet="ЗаказТовар">
+          <ScalarProperty Name="Код" ColumnName="Код" />
+          <ScalarProperty Name="КодТовара" ColumnName="КодТовара" />
+          <ScalarProperty Name="КодЗаказа" ColumnName="КодЗаказа" />
+          <ScalarProperty Name="КоличествоТовара" ColumnName="КоличествоТовара" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Пользователь">
+      <EntityTypeMapping TypeName="ОбувьModel.Пользователь">
+        <MappingFragment StoreEntitySet="Пользователь">
+          <ScalarProperty Name="Роль" ColumnName="Роль" />
+          <ScalarProperty Name="ФИО" ColumnName="ФИО" />
+          <ScalarProperty Name="Логин" ColumnName="Логин" />
+          <ScalarProperty Name="Пароль" ColumnName="Пароль" />
+          <ScalarProperty Name="Код" ColumnName="Код" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="ПунктВыдачи">
+      <EntityTypeMapping TypeName="ОбувьModel.ПунктВыдачи">
+        <MappingFragment StoreEntitySet="ПунктВыдачи">
+          <ScalarProperty Name="Адрес" ColumnName="Адрес" />
+          <ScalarProperty Name="Код" ColumnName="Код" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Товар">
+      <EntityTypeMapping TypeName="ОбувьModel.Товар">
+        <MappingFragment StoreEntitySet="Товар">
+          <ScalarProperty Name="Артикул" ColumnName="Артикул" />
+          <ScalarProperty Name="НаименованиеТовара" ColumnName="НаименованиеТовара" />
+          <ScalarProperty Name="ЕдиницаИзмерения" ColumnName="ЕдиницаИзмерения" />
+          <ScalarProperty Name="Цена" ColumnName="Цена" />
+          <ScalarProperty Name="Поставщик" ColumnName="Поставщик" />
+          <ScalarProperty Name="Производитель" ColumnName="Производитель" />
+          <ScalarProperty Name="КатегорияТовара" ColumnName="КатегорияТовара" />
+          <ScalarProperty Name="ДействующаяСкидка" ColumnName="ДействующаяСкидка" />
+          <ScalarProperty Name="КоличествоНаСкладе" ColumnName="КоличествоНаСкладе" />
+          <ScalarProperty Name="ОписаниеТовара" ColumnName="ОписаниеТовара" />
+          <ScalarProperty Name="Фото" ColumnName="Фото" />
+          <ScalarProperty Name="Код" ColumnName="Код" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+  </EntityContainerMapping>
+</Mapping>

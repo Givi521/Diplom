@@ -1,0 +1,230 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Gev\\source\\repos\\Podgotovka\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{36794B03-380D-4956-AD7B-2154B5123E26}|Podgotovka\\Podgotovka.csproj|c:\\users\\gev\\source\\repos\\podgotovka\\podgotovka\\model1.context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36794B03-380D-4956-AD7B-2154B5123E26}|Podgotovka\\Podgotovka.csproj|solutionrelative:podgotovka\\model1.context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36794B03-380D-4956-AD7B-2154B5123E26}|Podgotovka\\Podgotovka.csproj|c:\\users\\gev\\source\\repos\\podgotovka\\podgotovka\\model1.context.tt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{36794B03-380D-4956-AD7B-2154B5123E26}|Podgotovka\\Podgotovka.csproj|solutionrelative:podgotovka\\model1.context.tt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36794B03-380D-4956-AD7B-2154B5123E26}|Podgotovka\\Podgotovka.csproj|c:\\users\\gev\\source\\repos\\podgotovka\\podgotovka\\converters\\discounttobackgroundconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36794B03-380D-4956-AD7B-2154B5123E26}|Podgotovka\\Podgotovka.csproj|solutionrelative:podgotovka\\converters\\discounttobackgroundconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36794B03-380D-4956-AD7B-2154B5123E26}|Podgotovka\\Podgotovka.csproj|C:\\Users\\Gev\\source\\repos\\Podgotovka\\podgotovka\\windows\\productaddedit.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "RelativeMoniker": "D:0:0:{36794B03-380D-4956-AD7B-2154B5123E26}|Podgotovka\\Podgotovka.csproj|solutionrelative:podgotovka\\windows\\productaddedit.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36794B03-380D-4956-AD7B-2154B5123E26}|Podgotovka\\Podgotovka.csproj|C:\\Users\\Gev\\source\\repos\\Podgotovka\\podgotovka\\windows\\productaddedit.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{36794B03-380D-4956-AD7B-2154B5123E26}|Podgotovka\\Podgotovka.csproj|solutionrelative:podgotovka\\windows\\productaddedit.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36794B03-380D-4956-AD7B-2154B5123E26}|Podgotovka\\Podgotovka.csproj|C:\\Users\\Gev\\source\\repos\\Podgotovka\\podgotovka\\classes\\\u0442\u043E\u0432\u0430\u0440partial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36794B03-380D-4956-AD7B-2154B5123E26}|Podgotovka\\Podgotovka.csproj|solutionrelative:podgotovka\\classes\\\u0442\u043E\u0432\u0430\u0440partial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36794B03-380D-4956-AD7B-2154B5123E26}|Podgotovka\\Podgotovka.csproj|C:\\Users\\Gev\\source\\repos\\Podgotovka\\podgotovka\\\u0442\u043E\u0432\u0430\u0440.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36794B03-380D-4956-AD7B-2154B5123E26}|Podgotovka\\Podgotovka.csproj|solutionrelative:podgotovka\\\u0442\u043E\u0432\u0430\u0440.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36794B03-380D-4956-AD7B-2154B5123E26}|Podgotovka\\Podgotovka.csproj|C:\\Users\\Gev\\source\\repos\\Podgotovka\\podgotovka\\windows\\menuemp.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{36794B03-380D-4956-AD7B-2154B5123E26}|Podgotovka\\Podgotovka.csproj|solutionrelative:podgotovka\\windows\\menuemp.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36794B03-380D-4956-AD7B-2154B5123E26}|Podgotovka\\Podgotovka.csproj|C:\\Users\\Gev\\source\\repos\\Podgotovka\\podgotovka\\windows\\orderaddedit.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{36794B03-380D-4956-AD7B-2154B5123E26}|Podgotovka\\Podgotovka.csproj|solutionrelative:podgotovka\\windows\\orderaddedit.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36794B03-380D-4956-AD7B-2154B5123E26}|Podgotovka\\Podgotovka.csproj|C:\\Users\\Gev\\source\\repos\\Podgotovka\\podgotovka\\windows\\menuemp.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "RelativeMoniker": "D:0:0:{36794B03-380D-4956-AD7B-2154B5123E26}|Podgotovka\\Podgotovka.csproj|solutionrelative:podgotovka\\windows\\menuemp.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36794B03-380D-4956-AD7B-2154B5123E26}|Podgotovka\\Podgotovka.csproj|C:\\Users\\Gev\\source\\repos\\Podgotovka\\podgotovka\\windows\\orderaddedit.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "RelativeMoniker": "D:0:0:{36794B03-380D-4956-AD7B-2154B5123E26}|Podgotovka\\Podgotovka.csproj|solutionrelative:podgotovka\\windows\\orderaddedit.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36794B03-380D-4956-AD7B-2154B5123E26}|Podgotovka\\Podgotovka.csproj|C:\\Users\\Gev\\source\\repos\\Podgotovka\\podgotovka\\windows\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{36794B03-380D-4956-AD7B-2154B5123E26}|Podgotovka\\Podgotovka.csproj|solutionrelative:podgotovka\\windows\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36794B03-380D-4956-AD7B-2154B5123E26}|Podgotovka\\Podgotovka.csproj|C:\\Users\\Gev\\source\\repos\\Podgotovka\\podgotovka\\windows\\ordersmanager.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{36794B03-380D-4956-AD7B-2154B5123E26}|Podgotovka\\Podgotovka.csproj|solutionrelative:podgotovka\\windows\\ordersmanager.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 302,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Model1.Context.cs",
+              "DocumentMoniker": "C:\\Users\\Gev\\source\\repos\\Podgotovka\\Podgotovka\\Model1.Context.cs",
+              "RelativeDocumentMoniker": "Podgotovka\\Model1.Context.cs",
+              "ToolTip": "C:\\Users\\Gev\\source\\repos\\Podgotovka\\Podgotovka\\Model1.Context.cs",
+              "RelativeToolTip": "Podgotovka\\Model1.Context.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T17:10:48.04Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Model1.Context.tt",
+              "DocumentMoniker": "C:\\Users\\Gev\\source\\repos\\Podgotovka\\Podgotovka\\Model1.Context.tt",
+              "RelativeDocumentMoniker": "Podgotovka\\Model1.Context.tt",
+              "ToolTip": "C:\\Users\\Gev\\source\\repos\\Podgotovka\\Podgotovka\\Model1.Context.tt",
+              "RelativeToolTip": "Podgotovka\\Model1.Context.tt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-05-24T17:10:43.16Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DiscountToBackgroundConverter.cs",
+              "DocumentMoniker": "C:\\Users\\Gev\\source\\repos\\Podgotovka\\Podgotovka\\Converters\\DiscountToBackgroundConverter.cs",
+              "RelativeDocumentMoniker": "Podgotovka\\Converters\\DiscountToBackgroundConverter.cs",
+              "ToolTip": "C:\\Users\\Gev\\source\\repos\\Podgotovka\\Podgotovka\\Converters\\DiscountToBackgroundConverter.cs",
+              "RelativeToolTip": "Podgotovka\\Converters\\DiscountToBackgroundConverter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAcAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T13:11:32.997Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "\u0422\u043E\u0432\u0430\u0440.cs",
+              "DocumentMoniker": "C:\\Users\\Gev\\source\\repos\\Podgotovka\\Podgotovka\\\u0422\u043E\u0432\u0430\u0440.cs",
+              "RelativeDocumentMoniker": "Podgotovka\\\u0422\u043E\u0432\u0430\u0440.cs",
+              "ToolTip": "C:\\Users\\Gev\\source\\repos\\Podgotovka\\Podgotovka\\\u0422\u043E\u0432\u0430\u0440.cs",
+              "RelativeToolTip": "Podgotovka\\\u0422\u043E\u0432\u0430\u0440.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAqwBoAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T13:42:35.728Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ProductAddEdit.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Gev\\source\\repos\\Podgotovka\\Podgotovka\\Windows\\ProductAddEdit.xaml.cs",
+              "RelativeDocumentMoniker": "Podgotovka\\Windows\\ProductAddEdit.xaml.cs",
+              "ToolTip": "C:\\Users\\Gev\\source\\repos\\Podgotovka\\Podgotovka\\Windows\\ProductAddEdit.xaml.cs",
+              "RelativeToolTip": "Podgotovka\\Windows\\ProductAddEdit.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQBAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T06:27:57.191Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "\u0422\u043E\u0432\u0430\u0440Partial.cs",
+              "DocumentMoniker": "C:\\Users\\Gev\\source\\repos\\Podgotovka\\Podgotovka\\Classes\\\u0422\u043E\u0432\u0430\u0440Partial.cs",
+              "RelativeDocumentMoniker": "Podgotovka\\Classes\\\u0422\u043E\u0432\u0430\u0440Partial.cs",
+              "ToolTip": "C:\\Users\\Gev\\source\\repos\\Podgotovka\\Podgotovka\\Classes\\\u0422\u043E\u0432\u0430\u0440Partial.cs",
+              "RelativeToolTip": "Podgotovka\\Classes\\\u0422\u043E\u0432\u0430\u0440Partial.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T13:42:43.87Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "OrderAddEdit.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Gev\\source\\repos\\Podgotovka\\Podgotovka\\Windows\\OrderAddEdit.xaml.cs",
+              "RelativeDocumentMoniker": "Podgotovka\\Windows\\OrderAddEdit.xaml.cs",
+              "ToolTip": "C:\\Users\\Gev\\source\\repos\\Podgotovka\\Podgotovka\\Windows\\OrderAddEdit.xaml.cs",
+              "RelativeToolTip": "Podgotovka\\Windows\\OrderAddEdit.xaml.cs",
+              "ViewState": "AgIAAHoBAAAAAAAAAAAUwJUBAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T13:21:07.342Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MenuEmp.xaml",
+              "DocumentMoniker": "C:\\Users\\Gev\\source\\repos\\Podgotovka\\Podgotovka\\Windows\\MenuEmp.xaml",
+              "RelativeDocumentMoniker": "Podgotovka\\Windows\\MenuEmp.xaml",
+              "ToolTip": "C:\\Users\\Gev\\source\\repos\\Podgotovka\\Podgotovka\\Windows\\MenuEmp.xaml",
+              "RelativeToolTip": "Podgotovka\\Windows\\MenuEmp.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-07T06:24:25.299Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "OrdersManager.xaml",
+              "DocumentMoniker": "C:\\Users\\Gev\\source\\repos\\Podgotovka\\Podgotovka\\Windows\\OrdersManager.xaml",
+              "RelativeDocumentMoniker": "Podgotovka\\Windows\\OrdersManager.xaml",
+              "ToolTip": "C:\\Users\\Gev\\source\\repos\\Podgotovka\\Podgotovka\\Windows\\OrdersManager.xaml",
+              "RelativeToolTip": "Podgotovka\\Windows\\OrdersManager.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-07T06:24:32.728Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ProductAddEdit.xaml",
+              "DocumentMoniker": "C:\\Users\\Gev\\source\\repos\\Podgotovka\\Podgotovka\\Windows\\ProductAddEdit.xaml",
+              "RelativeDocumentMoniker": "Podgotovka\\Windows\\ProductAddEdit.xaml",
+              "ToolTip": "C:\\Users\\Gev\\source\\repos\\Podgotovka\\Podgotovka\\Windows\\ProductAddEdit.xaml",
+              "RelativeToolTip": "Podgotovka\\Windows\\ProductAddEdit.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-07T06:24:30.448Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "OrderAddEdit.xaml",
+              "DocumentMoniker": "C:\\Users\\Gev\\source\\repos\\Podgotovka\\Podgotovka\\Windows\\OrderAddEdit.xaml",
+              "RelativeDocumentMoniker": "Podgotovka\\Windows\\OrderAddEdit.xaml",
+              "ToolTip": "C:\\Users\\Gev\\source\\repos\\Podgotovka\\Podgotovka\\Windows\\OrderAddEdit.xaml",
+              "RelativeToolTip": "Podgotovka\\Windows\\OrderAddEdit.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-07T06:24:26.434Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "MenuEmp.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Gev\\source\\repos\\Podgotovka\\Podgotovka\\Windows\\MenuEmp.xaml.cs",
+              "RelativeDocumentMoniker": "Podgotovka\\Windows\\MenuEmp.xaml.cs",
+              "ToolTip": "C:\\Users\\Gev\\source\\repos\\Podgotovka\\Podgotovka\\Windows\\MenuEmp.xaml.cs",
+              "RelativeToolTip": "Podgotovka\\Windows\\MenuEmp.xaml.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAwwA4AAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T13:21:26.939Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\Gev\\source\\repos\\Podgotovka\\Podgotovka\\Windows\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "Podgotovka\\Windows\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\Gev\\source\\repos\\Podgotovka\\Podgotovka\\Windows\\MainWindow.xaml",
+              "RelativeToolTip": "Podgotovka\\Windows\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-07T06:24:29.203Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
